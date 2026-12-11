@@ -17,4 +17,7 @@ First release prepared for PyPI.
   BTC perpetual closes and the DVOL index, with saved real snapshots for tests.
 - Examples, including `examples/real_option_chain.py`, which prices a real dated
   Deribit BTC option chain and checks vanna against the exchange's own marks.
+- `vanna.analysis`: early-exercise premium and exercise boundary for American
+  options, American P&L attribution (Greek terms + change in early-exercise
+  premium + residual), and Greek grids for heatmaps.
 - `vanna` command-line tool and an optional PySide6 GUI (`pip install "vanna-greeks[gui]"`).
