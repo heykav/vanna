@@ -160,6 +160,12 @@ instead of it.
 
 ## What's actually novel here: Greek-attributed P&L
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/vanna-attribution.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/vanna-attribution-light.svg">
+  <img src="docs/img/vanna-attribution.svg" width="100%" alt="Schematic of vanna's P&L attribution: delta, gamma, theta, vega, vanna and volga terms, a separate hatched residual bar, and the total. Bar heights are illustrative.">
+</picture>
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/how-it-works-dark.svg">
@@ -401,3 +407,16 @@ within the same software environment. Without `--json`, the human summary is unc
 This is a simulation, not historical market data or live performance. Values are
 per share; a standard equity option contract usually represents 100 shares.
 The export does not pin dependencies or guarantee identical results across versions.
+
+## More from heykav
+
+Other things I have built, in the same spirit: each README says what the code does not do.
+
+<p align="center">
+<a href="https://github.com/heykav/volfit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/volfit.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/volfit-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/volfit.svg" width="49%" alt="volfit"></picture></a>
+<a href="https://github.com/heykav/quantdeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/quantdeck.svg" width="49%" alt="quantdeck"></picture></a>
+<a href="https://github.com/heykav/microprice-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/microprice-rust.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/microprice-rust-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/microprice-rust.svg" width="49%" alt="microprice-rust"></picture></a>
+<a href="https://github.com/heykav/pe-financial-calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/pe-financial-calculator.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/pe-financial-calculator-light.svg"><img src="https://raw.githubusercontent.com/heykav/heykav/main/assets/cards/pe-financial-calculator.svg" width="49%" alt="Rivet"></picture></a>
+</p>
+
+<p align="center"><a href="https://github.com/heykav">github.com/heykav</a> · <a href="https://krishnaanubhav.com">krishnaanubhav.com</a> · <a href="https://krishnaanubhav.com/newsletter/">Newsletter</a></p>
