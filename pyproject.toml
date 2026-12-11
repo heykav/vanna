@@ -1,24 +1,53 @@
 [project]
 name = "vanna-greeks"
-version = "0.1.0"
-description = "A model-driven options pricing, Greeks, and backtesting library."
+dynamic = ["version"]
+description = "Options pricing, Greeks (incl. vanna and volga) and backtesting with Greek-attributed P&L."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Krishna Anubhav" }]
+keywords = ["options", "black-scholes", "greeks", "vanna", "volga", "implied-volatility", "backtesting", "pnl-attribution"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
 dependencies = [
     "numpy>=1.26",
 ]
 
+[project.urls]
+Homepage = "https://github.com/heykav/vanna"
+Documentation = "https://github.com/heykav/vanna/blob/main/docs/API.md"
+"Live demo" = "https://heykav.github.io/vanna/"
+Source = "https://github.com/heykav/vanna"
+Issues = "https://github.com/heykav/vanna/issues"
+Changelog = "https://github.com/heykav/vanna/blob/main/CHANGELOG.md"
+
 [project.optional-dependencies]
 gui = ["PySide6>=6.5", "matplotlib>=3.8"]
-dev = ["pytest>=7.4"]
+dev = ["pytest>=7.4", "build>=1.2", "twine>=6.1"]
 
 [project.scripts]
 vanna = "vanna.cli:main"
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = { attr = "vanna.__version__" }
 
 [tool.setuptools.packages.find]
 include = ["vanna*"]

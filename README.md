@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/hero-dark.svg">
-  <img src="docs/img/hero-light.svg" alt="vanna banner: options pricing, Greeks and backtesting with every trade's P&amp;L attributed to its Greeks, over a plot of Black-Scholes call value against spot at four expiries">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/hero-light.svg" alt="vanna banner: options pricing, Greeks and backtesting with every trade's P&amp;L attributed to its Greeks, over a plot of Black-Scholes call value against spot at four expiries">
 </picture>
 </p>
 
@@ -16,7 +16,7 @@ delta to volatility. Desktop GUI included.
   &nbsp;&nbsp;
   <a href="#quick-start"><img src="https://img.shields.io/badge/Run%20locally-pip%20install%20and%20run-161715?style=for-the-badge&labelColor=0d0e0c" alt="Run vanna locally"></a>
   &nbsp;&nbsp;
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-161715?style=for-the-badge&labelColor=0d0e0c" alt="View the MIT license"></a>
+  <a href="https://github.com/heykav/vanna/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-161715?style=for-the-badge&labelColor=0d0e0c" alt="View the MIT license"></a>
   &nbsp;&nbsp;
   <a href="#contributing"><img src="https://img.shields.io/badge/Contribute-read%20how-161715?style=for-the-badge&labelColor=0d0e0c" alt="Read how to contribute to vanna"></a>
 </p>
@@ -41,7 +41,7 @@ broken down by Greek.
 - A sequential strategy backtester (ten strategies) whose trades are
   attributed to delta, gamma, theta, vega, vanna, volga, dividends, and an
   explicit residual.
-- Checked against QuantLib and py_vollib: see [docs/benchmarks.md](docs/benchmarks.md)
+- Checked against QuantLib and py_vollib: see [docs/benchmarks.md](https://github.com/heykav/vanna/blob/main/docs/benchmarks.md)
   for the measured accuracy and speed, including where vanna is slower.
 
 **Is not:**
@@ -64,7 +64,7 @@ broken down by Greek.
 
 ## Real market data (Deribit, public, no key)
 
-![Live chain tab of the web demo showing a real BTC option chain priced by vanna](docs/img/live-chain.jpg)
+![Live chain tab of the web demo showing a real BTC option chain priced by vanna](https://raw.githubusercontent.com/heykav/vanna/main/docs/img/live-chain.jpg)
 
 *Screenshot of the live demo on a real Deribit chain, taken on 2026-10-31 (13NOV26 expiry, BTC forward about $77.5k). Your own page load fetches fresh data.*
 
@@ -84,6 +84,12 @@ broken down by Greek.
   condor over about 400 days of real BTC perpetual closes with the real DVOL
   index as the vol path (`--live` downloads fresh data). The prices of the
   options are model prices at DVOL, not historical quotes.
+- **Real option-chain example.** `python examples/real_option_chain.py` prices
+  the saved, dated Deribit BTC option book (320 real quotes, three expiries,
+  taken 2026-10-29 20:19 UTC). vanna's price at Deribit's own mark IV matches
+  Deribit's mark to a median of 0.37 USD (max 7.42 USD); it prints the smile
+  solved from real mids and the Greeks of a real strangle. `--live` uses the
+  current book.
 
 Terms and limits, stated plainly: the data comes from Deribit's public
 unauthenticated API, which Deribit documents as fair-use rate limited; the data
@@ -94,7 +100,7 @@ snapshot, not a tick feed, and individual quotes can be stale or one-sided.
 
 ## Quick start
 
-`vanna` is not on PyPI yet. Install from source:
+`vanna` is not on PyPI yet (it will be published as `vanna-greeks`; see [docs/RELEASING.md](https://github.com/heykav/vanna/blob/main/docs/RELEASING.md)). Install from source:
 
 ```bash
 git clone https://github.com/heykav/vanna.git
@@ -117,9 +123,9 @@ result = run_backtest("covered_call", s0=100, iv0=0.22, r=0.03, mu=0.0,
 print(result.trades[-1].attribution)
 ```
 
-More: runnable scripts in [`examples/`](examples) (price and Greeks,
+More: runnable scripts in [`examples/`](https://github.com/heykav/vanna/tree/main/examples) (price and Greeks,
 implied vol, covered-call backtest with attribution, dividends), and the
-[API reference](docs/API.md).
+[API reference](https://github.com/heykav/vanna/blob/main/docs/API.md).
 
 **Names.** The distribution name in `pyproject.toml` is `vanna-greeks`,
 because the PyPI name `vanna` belongs to an unrelated project (vanna-ai).
@@ -128,7 +134,7 @@ this is released, `pip install vanna-greeks` would be the command, and it
 should not be installed into the same environment as the unrelated `vanna`
 package, since both provide a top-level `vanna` module.
 
-![Equity curve from the desktop GUI](screenshots/equity_curve.png)
+![Equity curve from the desktop GUI](https://raw.githubusercontent.com/heykav/vanna/main/screenshots/equity_curve.png)
 
 ## Why this exists
 
@@ -155,8 +161,8 @@ instead of it.
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/how-it-works-dark.svg">
-  <img src="docs/img/how-it-works-light.svg" alt="Five steps: inputs, synthetic stock and IV path, price the legs, trade P&amp;L, attribute to the Greeks plus an explicit residual" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/how-it-works-dark.svg">
+  <img src="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/how-it-works-light.svg" alt="Five steps: inputs, synthetic stock and IV path, price the legs, trade P&amp;L, attribute to the Greeks plus an explicit residual" width="900">
 </picture>
 </p>
 
@@ -176,16 +182,16 @@ disappear into "vega P&L" just to make a pie chart sum to 100%, and
 neither does this.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/attribution-dark.png">
-  <img src="docs/img/attribution-light.png" alt="Waterfall chart of one covered-call trade's P&amp;L split into delta, gamma, theta, vega, vanna, volga, dividend and residual terms that sum to the total of +3.23 per share" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/attribution-dark.png">
+  <img src="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/attribution-light.png" alt="Waterfall chart of one covered-call trade's P&amp;L split into delta, gamma, theta, vega, vanna, volga, dividend and residual terms that sum to the total of +3.23 per share" width="900">
 </picture>
 
 *One real trade (third trade of the `seed=42` covered-call run in
-[`examples/`](examples), with a 1% dividend yield). The bars sum exactly to
+[`examples/`](https://github.com/heykav/vanna/tree/main/examples), with a 1% dividend yield). The bars sum exactly to
 the trade's P&L; the residual is the small leftover, shown rather than
 hidden. Regenerate with `python scripts/make_figures.py`.*
 
-![Greek attribution in the desktop GUI](screenshots/greek_attribution.png)
+![Greek attribution in the desktop GUI](https://raw.githubusercontent.com/heykav/vanna/main/screenshots/greek_attribution.png)
 
 `tests/test_attribution.py` checks this isn't just algebra that happens
 to balance: it verifies the residual actually shrinks roughly cubically
@@ -196,13 +202,13 @@ theta/vega/vanna/volga exactly rather than leaking into them.
 ## Pricing core - verified, not just transcribed
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/accuracy-dark.png">
-  <img src="docs/img/accuracy-light.png" alt="Bar charts of the maximum absolute difference between vanna and QuantLib or py_vollib for price, delta, gamma, vega, theta and rho, all below 2e-12, plus implied-vol recovery error below 2e-9" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/accuracy-dark.png">
+  <img src="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/accuracy-light.png" alt="Bar charts of the maximum absolute difference between vanna and QuantLib or py_vollib for price, delta, gamma, vega, theta and rho, all below 2e-12, plus implied-vol recovery error below 2e-9" width="900">
 </picture>
 
 *Measured on a 2,016-point European grid against QuantLib 1.43 and
 py_vollib 1.0.12; the full tables, method and caveats (including where the
-binomial tree is slower) are in [docs/benchmarks.md](docs/benchmarks.md).
+binomial tree is slower) are in [docs/benchmarks.md](https://github.com/heykav/vanna/blob/main/docs/benchmarks.md).
 This shows the formulas are transcribed correctly, not that
 Black-Scholes fits any market.*
 
@@ -232,8 +238,8 @@ Black-Scholes fits any market.*
 ## Strategies
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/payoff-dark.png">
-  <img src="docs/img/payoff-light.png" alt="Payoff diagram of a covered call at expiration: profit rises with the stock up to the 106 strike then is capped at about +4.70 per share, with losses below break-even similar to holding the stock" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/payoff-dark.png">
+  <img src="https://raw.githubusercontent.com/heykav/vanna/main/docs/img/payoff-light.png" alt="Payoff diagram of a covered call at expiration: profit rises with the stock up to the 106 strike then is capped at about +4.70 per share, with losses below break-even similar to holding the stock" width="900">
 </picture>
 
 *Covered-call payoff at expiration for the strikes and premium of the same
@@ -273,7 +279,7 @@ breakdown.
 
 | Payoff diagram | Greek attribution |
 |---|---|
-| ![Payoff diagram](screenshots/payoff_diagram.png) | ![Greek attribution](screenshots/greek_attribution.png) |
+| ![Payoff diagram](https://raw.githubusercontent.com/heykav/vanna/main/screenshots/payoff_diagram.png) | ![Greek attribution](https://raw.githubusercontent.com/heykav/vanna/main/screenshots/greek_attribution.png) |
 
 ## Testing
 
@@ -319,7 +325,7 @@ regression test that walks the exact scenario that found it.
   `docs/app.js` also builds the summary table via DOM APIs rather than
   `innerHTML` string interpolation, on general principle even though
   every value going into it today is a computed number, not user text.
-- See [`SECURITY.md`](SECURITY.md) for what this does *not* cover (SRI
+- See [`SECURITY.md`](https://github.com/heykav/vanna/blob/main/SECURITY.md) for what this does *not* cover (SRI
   can't reach Pyodide's internally-fetched WASM/zip files; GitHub Pages
   doesn't allow custom response headers, so `frame-ancestors` genuinely
   isn't set) and how to report a vulnerability.
