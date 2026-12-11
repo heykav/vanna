@@ -21,6 +21,13 @@ delta to volatility. Desktop GUI included.
   <a href="#contributing"><img src="https://img.shields.io/badge/Contribute-read%20how-161715?style=for-the-badge&labelColor=0d0e0c" alt="Read how to contribute to vanna"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/showreel.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/img/showreel-light.svg">
+  <img src="docs/img/showreel.svg" width="100%" alt="An animated terminal that walks through vanna's pipeline stage by stage, beside an animated sketch of what it does. Decorative, not output.">
+</picture>
+
+
 No install, no server, no API key needed to try it — the
 [live demo](https://heykav.github.io/vanna/) runs the real Python engine
 client-side via [Pyodide](https://pyodide.org) (Python compiled to
