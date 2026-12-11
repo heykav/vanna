@@ -7,10 +7,10 @@
 </picture>
 
 <p>
-<a href="https://heykav.github.io/vanna/"><img src="https://img.shields.io/badge/live-demo-00e5ff?style=for-the-badge&labelColor=05060d" alt="live: demo" /></a>
-<a href="https://github.com/heykav/vanna"><img src="https://img.shields.io/badge/built%20with-Python-ff2bd6?style=for-the-badge&labelColor=05060d&logo=python" alt="built with: Python" /></a>
-<a href="https://github.com/heykav/vanna/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-7cff6b?style=for-the-badge&labelColor=05060d" alt="license: see LICENSE" /></a>
-<a href="https://github.com/heykav"><img src="https://img.shields.io/badge/more-heykav-e8f1ff?style=for-the-badge&labelColor=05060d" alt="more: heykav" /></a>
+<a href="https://heykav.github.io/vanna/"><img src="https://img.shields.io/badge/live-demo-00FF66?style=for-the-badge&labelColor=090A09" alt="live: demo" /></a>
+<a href="https://github.com/heykav/vanna"><img src="https://img.shields.io/badge/built%20with-Python-B6FF2E?style=for-the-badge&labelColor=090A09&logo=python" alt="built with: Python" /></a>
+<a href="https://github.com/heykav/vanna/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-see%20LICENSE-00FF66?style=for-the-badge&labelColor=090A09" alt="license: see LICENSE" /></a>
+<a href="https://github.com/heykav"><img src="https://img.shields.io/badge/more-heykav-F4F5F2?style=for-the-badge&labelColor=090A09" alt="more: heykav" /></a>
 </p>
 
 <sub><a href="#what-this-is-and-is-not">What this is, and is not</a> · <a href="#real-market-data-deribit-public-no-key">Real market data (Deribit, public, no key)</a> · <a href="#quick-start">Quick start</a> · <a href="#why-this-exists">Why this exists</a> · <a href="#whats-actually-novel-here-greek-attributed-pl">What's actually novel here: Greek-attributed P&L</a> · <a href="#pricing-core---verified-not-just-transcribed">Pricing core - verified, not just transcribed</a> · <a href="#strategies">Strategies</a></sub>
