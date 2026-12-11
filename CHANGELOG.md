@@ -4,7 +4,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 The PyPI distribution is named `vanna-greeks` (the name `vanna` on PyPI belongs to an
 unrelated project); the import name is `vanna`.
 
-## [0.1.0] - unreleased
+## [0.1.0] - 2026-12-11
 
 First release prepared for PyPI.
 
@@ -20,4 +20,7 @@ First release prepared for PyPI.
 - `vanna.analysis`: early-exercise premium and exercise boundary for American
   options, American P&L attribution (Greek terms + change in early-exercise
   premium + residual), and Greek grids for heatmaps.
+- Numerical accuracy: erfc-based normal CDF for deep out-of-the-money prices,
+  a safeguarded implied-vol solver, a Leisen-Reimer tree option, and strict JSON
+  simulation reports from the CLI.
 - `vanna` command-line tool and an optional PySide6 GUI (`pip install "vanna-greeks[gui]"`).
