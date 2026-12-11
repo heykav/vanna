@@ -21,6 +21,6 @@ by an unrelated project). Import name stays `vanna`.
    ```bash
    python -m twine upload dist/*
    ```
-5. Tag and push: `git tag v0.1.0 && git push origin v0.1.0`, then create a GitHub release.
+5. Tag and push: `git tag v0.2.0 && git push origin v0.2.0`, then create a GitHub release.
 
 Later, a GitHub Actions workflow with PyPI Trusted Publishing can replace the token.
