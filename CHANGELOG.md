@@ -4,9 +4,9 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 The PyPI distribution is named `vanna-greeks` (the name `vanna` on PyPI belongs to an
 unrelated project); the import name is `vanna`.
 
-## [0.1.0] - 2026-12-11
+## [0.2.0] - 2026-12-11
 
-First release prepared for PyPI.
+First release prepared for PyPI (0.1.0 was a GitHub-only release).
 
 - Black-Scholes(-Merton) and binomial pricing with continuous dividend yield, all
   first-order Greeks plus vanna and volga, and a bracketed implied-vol solver.
@@ -24,3 +24,7 @@ First release prepared for PyPI.
   a safeguarded implied-vol solver, a Leisen-Reimer tree option, and strict JSON
   simulation reports from the CLI.
 - `vanna` command-line tool and an optional PySide6 GUI (`pip install "vanna-greeks[gui]"`).
+
+## [0.1.0] - 2026-10-29
+
+First GitHub release (not published to PyPI).
