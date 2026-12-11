@@ -14,6 +14,7 @@ EXPECTED = {
     "covered_call_backtest.py": "Greek attribution summed",
     "dividend_yield.py": "put-call parity residual",
     "real_price_backtest.py": "REAL DATA",
+    "real_option_chain.py": "Short strangle",
 }
 
 
