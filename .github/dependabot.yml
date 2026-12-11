@@ -2,6 +2,10 @@ version: 2
 updates:
   - package-ecosystem: "pip"
     directory: "/"
+    # vanna is a library: keep minimum versions low so it installs next to
+    # users' other packages. Only open PRs that widen an upper bound or fix
+    # a security advisory, not ones that just raise a ">=" floor.
+    versioning-strategy: "increase-if-necessary"
     schedule:
       interval: "weekly"
     groups:

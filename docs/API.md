@@ -178,3 +178,28 @@ vanna STRATEGY [--spot S] [--iv IV] [--rate R] [--div-yield Q] [--drift MU]
 ```
 
 Prints summary statistics and the Greek attribution of the most recent trade. Exit code 1 on invalid parameters.
+
+## Analysis: early exercise, American attribution, Greek grids
+
+Source: `vanna/analysis.py`. Runnable demo: `examples/early_exercise_and_heatmap.py`.
+
+#### `vanna.analysis.early_exercise(S: float, K: float, T: float, r: float, sigma: float, is_call: bool, q: float = 0.0, steps: int = 400, n_boundary: int = 20) -> vanna.analysis.EarlyExercise`
+
+Early-exercise premium (American minus European on the same tree) and the exercise boundary through time.
+
+#### `vanna.analysis.EarlyExercise(american: float, european_tree: float, european_bs: float, premium: float, boundary_times: tuple[float, ...], boundary_spots: tuple[float, ...])`
+
+Result of `early_exercise`. `boundary_spots` is `nan` where early exercise is never optimal.
+
+#### `vanna.analysis.attribute_american_pnl(K: float, is_call: bool, r: float, S0: float, iv0: float, T0: float, S1: float, iv1: float, T1: float, q: float = 0.0, steps: int = 400) -> vanna.analysis.AmericanAttribution`
+
+Split one American option's P&L into Black-Scholes Greek terms for the European part, the change in early-exercise premium, and an exact residual.
+
+#### `vanna.analysis.AmericanAttribution(total_pnl: float, delta_pnl: float, gamma_pnl: float, theta_pnl: float, vega_pnl: float, vanna_pnl: float, volga_pnl: float, early_exercise_pnl: float, residual: float)`
+
+Result of `attribute_american_pnl`; `terms()` returns the parts, which sum exactly to `total_pnl`.
+
+#### `vanna.analysis.greek_grid(greek: str, K: float, r: float, spots, axis_values, axis: str = 'vol', is_call: bool = True, T: float = 0.25, sigma: float = 0.2, q: float = 0.0) -> numpy.ndarray`
+
+Any Black-Scholes Greek on a spot x vol or spot x time grid, as a numpy array for heatmaps.
+

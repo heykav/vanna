@@ -15,6 +15,7 @@ EXPECTED = {
     "dividend_yield.py": "put-call parity residual",
     "real_price_backtest.py": "REAL DATA",
     "real_option_chain.py": "Short strangle",
+    "early_exercise_and_heatmap.py": "early-exercise premium",
 }
 
 
